@@ -1,0 +1,35 @@
+﻿# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+writable/logs/
+writable/logs/*.log
+!writable/logs/index.html
+
+# Cache
+writable/cache/
+writable/cache/*
+!writable/cache/index.html
+
+# Session
+writable/session/
+
+# Uploads
+writable/uploads/
+
+# Vercel
+.vercel/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Development
+*.log
+*.tmp
